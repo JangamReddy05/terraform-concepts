@@ -1,0 +1,18 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+
+# Variable files
+terraform.tfvars
+*.tfvars
+
+# Logs
+crash.log
+
+# VS Code
+.vscode/
+
+# Terraform lock file (optional)
+.terraform.lock.hcl
