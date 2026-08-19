@@ -15,4 +15,4 @@ crash.log
 .vscode/
 
 # Terraform lock file (optional)
-.terraform.lock.hcl
+.terraform.lock.hclterraform.exe
